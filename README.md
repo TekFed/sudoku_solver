@@ -2,8 +2,8 @@
 
 A clean Sudoku solver with a modern Tkinter GUI.
 
-![Sudoku Solver](https://via.placeholder.com/800x500/0066cc/ffffff?text=Sudoku+Solver+GUI)  
-*(Screenshot placeholder – replace with your own after running the app)*
+![Sudoku Solver](screenshot/example.png)  
+![Sudoku Solver](screenshot/example_solved.png)  
 
 ## Features
 
@@ -34,10 +34,6 @@ That's it! No `pip install` needed.
 4. Click **Solve** – the board will be filled with the solution
 5. Use **Clear** to start over
 
-## Screenshot (example)
-
-When you run it, you'll see a beautiful centered grid that adjusts perfectly when you resize the window.
-
 ## License
 
 MIT License – feel free to use, modify, and share!
@@ -45,5 +41,3 @@ MIT License – feel free to use, modify, and share!
 ---
 
 Made with Grok, ❤️ and lots of ☕ for Sudoku lovers
-
-Just copy the entire block above and paste it into your `README.md` file on GitHub. It's short, clean, and professional. You can replace the placeholder image with a real screenshot later. Enjoy!

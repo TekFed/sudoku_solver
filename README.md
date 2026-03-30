@@ -2,8 +2,9 @@
 
 A clean Sudoku solver with a modern Tkinter GUI.
 
-![Sudoku Solver](screenshot/example.png)  
-![Sudoku Solver](screenshot/example_solved.png)  
+|Example Puzzle (Loaded)                  | Example Puzzle (solved)                         |
+|-----------------------------------------|-------------------------------------------------|
+|![Sudoku Solver](screenshot/example.png)  | ![Sudoku Solver](screenshot/example_solved.png)| 
 
 ## Features
 
